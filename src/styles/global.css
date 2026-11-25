@@ -505,7 +505,7 @@ h1 span {
 
 /*
  * Hero Showcase: a deck of three opaque cards, the first Slide of each Featured Project.
- * The first (Markuli) is in front. The two behind are lifted with transform, so each header strip peeks above
+ * The first (Mnemora) is in front. The two behind are lifted with transform, so each header strip peeks above
  * the card in front and no text sits over another picture. The 104px top padding is the room for the peeks (88px) plus a 16px gap above the back card.
  */
 .hero-showcase {
@@ -1390,6 +1390,11 @@ h1 span {
 @media (max-width: 859.98px) {
   .ruler {
     display: none;
+  }
+
+  /* The deck's front card is the LCP image and does not animate; a fading-in intro would let the photo paint before the title. */
+  .hero-intro.rise {
+    animation: none;
   }
 
   /* One small blur still cost main-thread time in a throttled mobile run (#7). */

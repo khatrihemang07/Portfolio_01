@@ -49,7 +49,7 @@ A small quiet pill under the Hero's Call to Action stating one fact about the ow
 _Avoid_: Stat Tile, badge, counter, widget
 
 **Hero Showcase**:
-The deck of three cards in the right half of the Hero, one per Featured Project. Each card shows the project's name, its stack line and the first Slide's image, and links to that Project's Project Block. The first Featured Project's card (currently Mnemora) is in front.
+The deck of three cards in the right half of the Hero, one per Featured Project. Each card shows the project's name, its stack line and the first Slide's image, and links to that Project's Project Block. The first Featured Project's card (currently Mnemora) is in front. On narrow screens the deck sits below the Hero's text rather than in the right half.
 _Avoid_: Hero image, collage, carousel
 
 **Fact**:
